@@ -1,0 +1,144 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+  background: #080b14;
+  color: white;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+  background: #111827;
+  border: 1px solid #263247;
+  border-radius: 15px;
+}
+
+.auth-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #e50914;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+
+.auth-logo span span {
+  color: white;
+}
+
+.auth-card h1 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: #a7afbd;
+  margin-bottom: 30px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.auth-field label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.auth-field input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #354155;
+  border-radius: 7px;
+  background: #0b1220;
+  color: white;
+  outline: none;
+}
+
+.auth-field input:focus {
+  border-color: #e50914;
+}
+
+.auth-name-row {
+  display: flex;
+  gap: 15px;
+}
+
+.password-wrapper {
+  display: flex;
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 45px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 14px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-submit:hover {
+  background: #b80710;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #a7afbd;
+}
+
+.auth-footer a,
+.back-home {
+  color: #e50914;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-home {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 18px;
+  }
+
+  .auth-name-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

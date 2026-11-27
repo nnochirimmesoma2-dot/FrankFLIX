@@ -1,0 +1,150 @@
+.details-page {
+  min-height: 100vh;
+  background: #08090e;
+  position: relative;
+  overflow: hidden;
+}
+
+.details-background {
+  position: absolute;
+  inset: 0;
+  height: 650px;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.65;
+}
+
+.details-content {
+  position: relative;
+  z-index: 1;
+  padding: 35px 7%;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  margin-bottom: 60px;
+}
+
+.details-layout {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  max-width: 1050px;
+}
+
+.details-poster {
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.details-info {
+  max-width: 600px;
+}
+
+.details-label {
+  color: #e50938;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.details-info h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  margin-bottom: 22px;
+}
+
+.details-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 25px;
+  color: #ddd;
+}
+
+.details-meta span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.details-description {
+  color: #c3c3ca;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.details-info h3 {
+  margin-bottom: 12px;
+}
+
+.watch-now {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 25px;
+  background: #e50938;
+  color: white;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.video-section {
+  margin-top: 100px;
+}
+
+.video-section h2 {
+  margin-bottom: 25px;
+}
+
+.video-player {
+  display: block;
+  width: 100%;
+  max-width: 950px;
+  background: #000;
+  border-radius: 12px;
+}
+
+.video-note {
+  color: #999;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.movie-not-found {
+  color: white;
+  padding: 80px;
+}
+
+@media (max-width: 650px) {
+  .details-content {
+    padding: 25px 5%;
+  }
+
+  .back-link {
+    margin-bottom: 35px;
+  }
+
+  .details-layout {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .details-poster {
+    width: 210px;
+  }
+
+  .details-info h1 {
+    font-size: 38px;
+  }
+
+  .video-section {
+    margin-top: 60px;
+  }
+}
